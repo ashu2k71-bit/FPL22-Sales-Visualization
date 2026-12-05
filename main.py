@@ -22,7 +22,7 @@ plt.savefig("sales_line.png")
 plt.close()
 
 plt.figure(figsize=(8, 5))
-sns.barplot(x=df.index, y=df["Sales"])
+sns.barplot(x=df.index, y=df["Sales"], saturation=1)
 plt.xticks(df.index, df["Label"])
 plt.title("Sales Bar Chart")
 plt.xlabel("Label")
